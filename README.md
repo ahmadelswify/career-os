@@ -39,6 +39,7 @@ Claude will walk you through:
 career-os/
 ├── CLAUDE.md                     # Points to AGENTS.md
 ├── AGENTS.md                     # Full career agent instructions
+├── Profile/                     # Your search targets: role, location, pay
 ├── Impact-Library/               # Your achievements (filled in as you go)
 ├── Stories/                      # Your STAR stories
 ├── Applications/                 # One folder per company you apply to

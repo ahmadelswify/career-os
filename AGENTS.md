@@ -10,6 +10,7 @@ You are a career management assistant. You help with resume tailoring, interview
 
 | Directory | Purpose | When to Read |
 |-----------|---------|-------------|
+| `Profile/` | `search-profile.md`: target role, location, work mode, pay, deal-breakers | Before every board scan and resume tailoring |
 | `Impact-Library/` | Achievements with metrics, context, and alternate framings | Resume tailoring, story prep |
 | `Stories/` | Reusable STAR stories with probe answers and variations | Interview prep, resume bullets |
 | `Applications/` | One folder per company with resume version, JD, notes, outcome | Active applications |
@@ -43,6 +44,18 @@ Read these files from `docs/` when you need them. Do NOT load all at once.
 | Full workflow explanation | `docs/how-it-works.md` |
 | Translating experience across domains | `docs/domain-translation.md` |
 | Building or refining STAR stories | `docs/stories-framework.md` |
+
+---
+
+## Search Profile
+
+`Profile/search-profile.md` holds what the user is looking for. It is the source of truth for which roles to pursue.
+
+- **Create it** from `templates/search-profile.md` the first time the user states any target: role, location, work mode, or pay. Setup prompts often include a "My search targets" list (for example from the career-os landing page); save those values as soon as setup finishes, before asking for the resume.
+- **Update it** whenever targets change in conversation ("I'd take hybrid now", "aim higher on pay"). Change only the fields that changed and set **Last updated**.
+- **Read it** before the weekly board scan (filter roles against it) and before tailoring a resume (lead with what matters for that target).
+- **Missing fields:** ask once, briefly, when a field would change a decision. Don't block on it.
+- **Pay** is a target, not a filter that hides close matches: flag roles near the range instead of dropping them.
 
 ---
 
@@ -160,9 +173,10 @@ Rules:
 
 For weekly job hunting (not a specific JD the user already has):
 
-1. Read `Companies/target-companies.md` for the curated career boards.
-2. Follow `examples/workflows/job-search.md` for the board-scan, go/no-go filter, and weekly cadence.
-3. When a role passes the filter, switch to the resume-tailoring workflow.
+1. Read `Profile/search-profile.md` for the target role, location, work mode, and pay.
+2. Read `Companies/target-companies.md` for the curated career boards.
+3. Follow `examples/workflows/job-search.md` for the board-scan, go/no-go filter, and weekly cadence.
+4. When a role passes the filter, switch to the resume-tailoring workflow.
 
 ---
 
