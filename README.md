@@ -16,7 +16,7 @@ A complete career management system that handles the full job search lifecycle: 
 
 **"How do I land my next role?"**
 
-If you need professional task management, see [work-os](https://github.com/ahmadelswify/work-os). If you need life management, see [personal-os](https://github.com/ahmadelswify/personal-os).
+If you need professional task management, see [work-os](https://github.com/ahmadelswify/work-os).
 
 ## Quick Start
 
